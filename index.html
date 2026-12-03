@@ -4,39 +4,124 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>M.A Cozy Flow Games</title>
-<meta name="description" content="Calm puzzle and arcade games for Android.">
-<style>
-  :root { --bg:#f7f8fb; --card:#ffffff; --ink:#1a2030; --mist:#5a6478; --line:#dde2ec; --accent:#0f8f7a; }
-  @media (prefers-color-scheme: dark) {
-    :root { --bg:#0b0f1c; --card:#121a2c; --ink:#e8edf7; --mist:#9aa6bd; --line:#24304a; --accent:#5fe0c4; }
-  }
-  * { box-sizing:border-box; }
-  body { margin:0; background:var(--bg); color:var(--ink); font:17px/1.6 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; }
-  main { max-width:760px; margin:0 auto; padding:48px 16px 64px; }
-  h1 { font-size:32px; margin:0 0 4px; }
-  .meta { color:var(--mist); margin:0 0 30px; }
-  .game { background:var(--card); border:1px solid var(--line); border-radius:14px; padding:18px 20px; }
-  .game h2 { margin:0 0 4px; font-size:21px; }
-  .game p { margin:0 0 10px; color:var(--mist); }
-  a { color:var(--accent); }
-  footer { margin-top:40px; color:var(--mist); font-size:14px; }
-</style>
+<meta name="description" content="M.A Cozy Flow Games makes calm, bright games for Android: Beamlock, a light puzzle, and Glide Shift, a neon runner.">
+<meta property="og:title" content="M.A Cozy Flow Games">
+<meta property="og:description" content="Calm, bright games for Android.">
+<meta property="og:image" content="https://muawiyya.github.io/img/beamlock/feature.webp">
+<meta name="theme-color" content="#0b0f1c">
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Sora:wght@600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="assets/site.css">
 </head>
 <body>
+<div class="sky"></div>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="./"><img src="assets/logo.svg" alt="" width="34" height="34"><span>M.A Cozy Flow Games</span></a>
+    <nav class="nav">
+      <a href="#games">Games</a>
+      <a href="#about" class="hide-sm">About</a>
+      <a href="#contact">Contact</a>
+    </nav>
+  </div>
+</header>
+
 <main>
-<h1>M.A Cozy Flow Games</h1>
-<p class="meta">Calm puzzle and arcade games for Android.</p>
-<div class="game">
-  <h2>Beamlock</h2>
-  <p>Turn mirrors, steer the light, fill every vial. A calm puzzle game.</p>
-  <a href="beamlock/privacy.html">Privacy policy</a>
-</div>
-<div class="game" style="margin-top:14px">
-  <h2>Glide Shift</h2>
-  <p>Fly a glider down a neon glass corridor, shift colour to smash the matching panes, and dodge everything else.</p>
-  <a href="glide-shift/privacy.html">Privacy policy</a>
-</div>
-<footer>Contact: <a href="mailto:muawiyyaabubakar1@gmail.com">muawiyyaabubakar1@gmail.com</a></footer>
+  <div class="wrap">
+    <section class="hero">
+      <div class="hero-text">
+      <span class="pill">Indie game studio</span>
+      <h1 style="margin-top:18px">Games that feel <em>calm and bright.</em></h1>
+      <p class="lead">We make small, polished games for Android. Easy to pick up, satisfying to master, and fair to play: no timers that rush you and no ads you didn't ask for.</p>
+      <div class="actions">
+        <a class="btn primary" href="#games">See our games</a>
+        <a class="btn" href="beamlock/#test">Help test Beamlock</a>
+      </div>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <img class="phone p1" src="img/beamlock/shot2.webp" alt="" width="480" height="960">
+        <img class="phone p2" src="img/glide-shift/shot1.webp" alt="" width="480" height="853">
+      </div>
+    </section>
+
+    <section id="games">
+      <div class="kicker">Our games</div>
+      <h2 class="section-title">Two worlds of light</h2>
+      <div class="games">
+        <a class="game-card" href="beamlock/" style="--card-accent:#5bd38a">
+          <div class="banner"><img src="img/beamlock/feature.webp" alt="Beamlock: turn mirrors, steer the light, fill every vial" width="1024" height="500"></div>
+          <div class="body">
+            <img class="icon" src="img/beamlock/icon.webp" alt="" width="64" height="64">
+            <div style="flex:1;min-width:0">
+              <h3>Beamlock</h3>
+              <div class="genre">Light puzzle</div>
+              <p class="blurb">Turn mirrors and the light bends. Steer every beam into its vial and never touch a mine. 150 calm levels, a Daily puzzle and Endless mode.</p>
+              <div class="meta"><span class="pill" style="--accent:#5bd38a">In testing · coming soon to Google Play</span><span class="more">Learn more →</span></div>
+            </div>
+          </div>
+        </a>
+        <a class="game-card" href="glide-shift/" style="--card-accent:#a77bff">
+          <div class="banner"><img src="img/glide-shift/feature.webp" alt="Glide Shift: glide fast, shift smart" width="1024" height="500"></div>
+          <div class="body">
+            <img class="icon" src="img/glide-shift/icon.webp" alt="" width="64" height="64">
+            <div style="flex:1;min-width:0">
+              <h3>Glide Shift</h3>
+              <div class="genre">Endless neon runner</div>
+              <p class="blurb">Fly a neon glass corridor. Smash glass in your colour, dodge everything else, and shift colour to find the safe path.</p>
+              <div class="meta"><span class="pill" style="--accent:#a77bff">Coming soon to Google Play</span><span class="more">Learn more →</span></div>
+            </div>
+          </div>
+        </a>
+      </div>
+    </section>
+
+    <section id="about">
+      <div class="kicker">How we make games</div>
+      <h2 class="section-title">Cozy, fair and made with care</h2>
+      <div class="values">
+        <div class="value">
+          <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#ffc547" stroke-width="2" stroke-linecap="round"><path d="M12 3v3M12 18v3M3 12h3M18 12h3M5.6 5.6l2.1 2.1M16.3 16.3l2.1 2.1M5.6 18.4l2.1-2.1M16.3 7.7l2.1-2.1"/><circle cx="12" cy="12" r="3.5"/></svg></div>
+          <h3>One idea, done well</h3>
+          <p>Each game starts from one simple action, like turning a mirror or steering a glider, and grows from there.</p>
+        </div>
+        <div class="value">
+          <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#5bd38a" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7 3v6c0 4.5-3 7.5-7 9-4-1.5-7-4.5-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></div>
+          <h3>Fair to play</h3>
+          <p>Our only ads are short videos you choose to watch for a reward. Your progress stays on your phone.</p>
+        </div>
+        <div class="value">
+          <div class="dot"><svg viewBox="0 0 24 24" fill="none" stroke="#a77bff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12.8A9 9 0 1 1 11.2 3a7 7 0 0 0 9.8 9.8z"/></svg></div>
+          <h3>Calm by design</h3>
+          <p>Soft music, night-time colours and no pressure. Play for two minutes or for an hour.</p>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact">
+      <div class="band">
+        <div>
+          <h2>Say hello</h2>
+          <p>Feedback, bugs, ideas or press: we read every message.</p>
+        </div>
+        <a class="btn primary" href="mailto:muawiyyaabubakar1@gmail.com">muawiyyaabubakar1@gmail.com</a>
+      </div>
+    </section>
+  </div>
 </main>
+
+<footer>
+  <div class="wrap">
+    <div>© 2026 M.A Cozy Flow Games</div>
+    <nav>
+      <a href="beamlock/">Beamlock</a>
+      <a href="glide-shift/">Glide Shift</a>
+      <a href="beamlock/privacy.html">Beamlock privacy</a>
+      <a href="glide-shift/privacy.html">Glide Shift privacy</a>
+    </nav>
+  </div>
+</footer>
 </body>
 </html>
