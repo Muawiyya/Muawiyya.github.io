@@ -47,6 +47,18 @@
       </div>
     </section>
 
+    <section id="reel">
+      <div class="kicker">Watch</div>
+      <h2 class="section-title">One touch, three games</h2>
+      <div class="reel">
+        <video id="reel-video" controls preload="none" playsinline width="1280" height="720" poster="img/studio/reel.webp" aria-label="Studio reel: real gameplay from Beamlock, Glide Shift and Refracture, set to music">
+          <source src="media/studio-reel.mp4" type="video/mp4">
+        </video>
+        <button class="reel-play" type="button" aria-label="Play the studio reel, 31 seconds, with music" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.2v13.6a1 1 0 0 0 1.5.86l11.2-6.8a1 1 0 0 0 0-1.72L9.5 4.34A1 1 0 0 0 8 5.2z"/></svg></button>
+      </div>
+      <p class="small-print">31 seconds, with music. Real gameplay from all three games.</p>
+    </section>
+
     <section id="games">
       <div class="kicker">Our games</div>
       <h2 class="section-title">Worlds of light and glass</h2>
@@ -136,5 +148,15 @@
     </nav>
   </div>
 </footer>
+<script>
+// The big play button starts the reel; the video's own controls take over from there.
+(function () {
+  var v = document.getElementById('reel-video'), b = document.querySelector('.reel-play');
+  if (!v || !b) return;
+  v.controls = false; b.hidden = false;
+  b.addEventListener('click', function () { b.hidden = true; v.controls = true; v.play(); v.focus(); });
+  v.addEventListener('ended', function () { v.controls = false; b.hidden = false; v.load(); });
+})();
+</script>
 </body>
 </html>

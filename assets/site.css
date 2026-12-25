@@ -92,6 +92,18 @@ section { padding: 40px 0; }
 .kicker { color: var(--accent); font-size: 13px; font-weight: 700; letter-spacing: .12em; text-transform: uppercase; margin-bottom: 10px; }
 .section-title { font-size: clamp(26px, 4vw, 38px); font-weight: 700; margin-bottom: 26px; }
 
+/* studio reel */
+.reel { position: relative; border-radius: var(--radius); overflow: hidden; border: 1px solid var(--edge); background: #05070d;
+  aspect-ratio: 16 / 9; box-shadow: 0 30px 90px -40px rgba(255, 197, 71, .45); }
+.reel video { display: block; width: 100%; height: 100%; object-fit: cover; }
+.reel-play { position: absolute; inset: 0; width: 100%; border: 0; padding: 0; cursor: pointer; display: grid; place-items: center;
+  background: linear-gradient(rgba(5, 7, 13, .05), rgba(5, 7, 13, .35)); }
+.reel-play[hidden] { display: none; }
+.reel-play svg { width: clamp(64px, 9vw, 96px); height: clamp(64px, 9vw, 96px); padding: clamp(18px, 2.6vw, 28px); border-radius: 50%;
+  background: var(--gold); fill: #1a1406; box-shadow: 0 12px 50px -8px rgba(255, 197, 71, .7); transition: transform .15s ease; }
+.reel-play:hover svg { transform: scale(1.06); }
+.reel-play:focus-visible { outline: 3px solid var(--gold); outline-offset: -6px; border-radius: var(--radius); }
+
 /* game cards on the home page */
 .games { display: grid; gap: 22px; grid-template-columns: 1fr; }
 @media (min-width: 860px) { .games { grid-template-columns: 1fr 1fr; } }
